@@ -12,6 +12,8 @@
 
 Board Games Companion app allows you to keep track of three different type of collections - your own, your friends' and your wishlist.
 
+[[/images/details.png]]
+
 ## Own
 
 ## Friends
