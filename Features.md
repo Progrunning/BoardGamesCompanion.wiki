@@ -32,19 +32,14 @@ Type the title of a board game that you're looking for, in the top search bar, t
 
 # BGG Integration
 
-The app integrates with the [Board Game Geek](https://boardgamegeek.com/) via its publicly available [XML API](https://boardgamegeek.com/wiki/page/BGG_XML_API2).
+The app integrates with the [Board Game Geek](https://boardgamegeek.com/) via its publicly available [XML API](https://boardgamegeek.com/wiki/page/BGG_XML_API2). It uses this API to retrieve the detailed information about the board games, to search for any title, sync down BGG collections and to show the currently TOP 50 hot board games.
+
+## Sync
+
+Syncing collections
 
 ## Search Board Games
 
 Browse through the database of virtually all of the board games out there.
 
-
-
-- Syncing down your collection of board games
-- Viewing the current TOP 50 hot board games
-
-<p>
-  <img src="https://progrunning.net/content/images/2020/05/BGC-Search-and-Hot-Games.jpg" width="250" />
-  <img src="https://progrunning.net/content/images/2020/05/BGC-Board-Game-Details.jpg" width="250" /> 
-  <img src="https://progrunning.net/content/images/2020/05/BGC-Collection.jpg" width="250" />
-</p>
+## TOP 50 Hot Board Games
