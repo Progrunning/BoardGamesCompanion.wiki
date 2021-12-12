@@ -10,17 +10,16 @@
 
 # Collections
 
-Board Games Companion app allows you to keep track of three different type of collections - your own, your friends' and your wishlist.
+Board Games Companion app allows you to keep track of three different type of collections - your **own**, your **friends'** and games that are on your **wishlist**.
 
-[[/images/details.png]]
-
-## Own
-
-## Friends
-
-## Wishlist
+<p>
+  [[/images/collections.png|width=300px]]
+  [[/images/details_collections.png|width=300px]]
+</p>
 
 ## Filtering
+
+
 
 # BGG Integration
 
