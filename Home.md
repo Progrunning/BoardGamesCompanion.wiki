@@ -8,7 +8,7 @@ Welcome to the **Board Games Companion** Wiki!
 
 # What is Board Games Companion?
 
-Board Games Companion (aka BGC) is an open source [iOS](#ios-application) and [Android](#android-application) application, created by Mikolaj Kieres - an independent developer - who is also a board games fan.
+Board Games Companion (aka BGC) is an open source [iOS](#ios-application) and [Android](#android-application) application, started by Mikolaj Kieres - an independent developer and a board games fan - as a project to learn [Flutter](https://flutter.dev/).
 
 If you're interested in what BGC can offer, head to the [Features](https://github.com/Progrunning/BoardGamesCompanion/wiki/Features) section of this Wiki to learn more about it.
 
