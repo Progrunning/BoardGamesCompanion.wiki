@@ -3,8 +3,10 @@
   - [Filter](#filter-and-sort)
   - [Search](#search)
 - [BGG Integration](#bgg-integration)
-  - [Search](#search-board-games)
-  - [Sync](#sync)
+  - [Game Details](#details)
+  - [Search](#search)
+  - [Sync](#sync-down-collections)
+  - [Top 50 Hot Board Games](#top-50-hot-board-games)
 
 # Collections
 
@@ -62,15 +64,21 @@ There are two ways of doing it. If you don't have any games in your collection y
  - [BGG] Whishlist -> [BGC] Whishlist
  - [BGG] Want To Buy -> [BGC] Whishlist
 
-> **NOTE:** The synchronisation of games work only **ONE WAY** - from BGG into the Board Games Companion app. For example, if you add new games to your collection using BGC App and hit sync, these will not show up in your Board Game Geek profile.
-
 <p>
   [[/images/sync_games.png|width=300px]]
   [[/images/sync_settings.png|width=300px]]
 </p>
 
+> **NOTE:** The synchronisation of games works only **ONE WAY** - from BGG into the Board Games Companion app. For example, if you add new games to your collection using BGC App and hit sync, these will not show up in your Board Game Geek profile.
+
 ## Search Board Games
 
-Browse through the database of virtually all of the board games out there.
+Browse through the database of virtually all of the board games out there. Type in the full or partial title of the game that you're interested in and hit submit.
+
+[[/images/search.png|width=300px]]
 
 ## TOP 50 Hot Board Games
+
+See what are the hottest titles that people are currently expressing interest in. This TOP 50 list is an equivalnet of what you would see on the BGG webiste.
+
+[[/images/hot_board_games.png|width=300px]]
