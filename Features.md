@@ -36,7 +36,7 @@ The app integrates with the [Board Game Geek](https://boardgamegeek.com/) via it
 
 - Retrieve the [detailed information](#details) about the board games
 - [Search](#search-board-games) for any title
-- [Sync down BGG collections](#sync) 
+- [Sync down BGG collections](#sync-down-collections) 
 - Show the currently [TOP 50 hot board games](#top-50-hot-board-games).
 
 ## Details
@@ -50,9 +50,24 @@ On the details screen you can find information about the game statistics, among 
   [[/images/details_expansions.png|width=300px]]
 </p>
 
-## Sync
+## Sync Down Collections
 
-Syncing collections
+If you're a part of the [**B**oard **G**ame **G**eek](https://www.boardgamegeek.com/) community then you could provide your BGG username and sync your existing collection into the app.
+
+There are two ways of doing it. If you don't have any games in your collection yet, then you will see the screen with instructions on how to add the games to your collection - you can either search for them or enter your BGG username and sync your existing collection. The other option is to go to *settings* bottom tab and from there you can enter your username and hit *sync*.
+
+ Both of the above work in the same way. The app reaches out to BGG XML API and retrieves your collections. The BGG collections are mapped into the BGC app collection in the following way:
+
+ - [BGG] Own -> [BGC] Owned
+ - [BGG] Whishlist -> [BGC] Whishlist
+ - [BGG] Want To Buy -> [BGC] Whishlist
+
+> **NOTE:** The synchronisation of games work only **ONE WAY** - from BGG into the Board Games Companion app. For example, if you add new games to your collection using BGC App and hit sync, these will not show up in your Board Game Geek profile.
+
+<p>
+  [[/images/sync_games.png|width=300px]]
+  [[/images/sync_settings.png|width=300px]]
+</p>
 
 ## Search Board Games
 
