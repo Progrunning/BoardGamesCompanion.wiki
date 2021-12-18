@@ -10,6 +10,8 @@ Welcome to the **Board Games Companion** Wiki!
 
 Board Games Companion (aka BGC) is an open source [iOS](#ios-application) and [Android](#android-application) application, created by Mikolaj Kieres - an independent developer - who is also a board games fan.
 
+If you're interested in what BGC can offer, head to the [Features](https://github.com/Progrunning/BoardGamesCompanion/wiki/Features) section of this Wiki to learn more about it.
+
 ## Android Application
 
 <a href='https://play.google.com/store/apps/details?id=com.progrunning.boardgamescompanion&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1' target="_blank"><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png' width=250/></a>
