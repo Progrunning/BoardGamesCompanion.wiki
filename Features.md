@@ -1,3 +1,5 @@
+# Overview
+This page is divided in sections that describe all of the features of the Board Games Companion application.
 # Contents
 - [Collections](#collections)
   - [Filter](#filter-and-sort)
@@ -5,9 +7,11 @@
 - [BGG Integration](#bgg-integration)
   - [Game Details](#details)  
   - [Search](#search)
-  - [Sync](#sync-down-collections)
+  - [Import Collections](#import-collections)
+  - [Import Plays](#import-plays)
   - [Top 50 Hot Board Games](#top-50-hot-board-games)
 - [Log Games](#log-games)
+  - [Players](#players)
   - [Entering Points](#entering-points)
   - [Statistics](#statistics)
 # Collections
@@ -40,7 +44,7 @@ The app integrates with the [Board Game Geek](https://boardgamegeek.com/) via it
 
 - Retrieve the [detailed information](#details) about the board games
 - [Search](#search-board-games) for any title
-- [Sync down BGG collections](#sync-down-collections) 
+- [Import BGG collections](#import-collections) 
 - Show the currently [TOP 50 hot board games](#top-50-hot-board-games).
 
 ## Details
@@ -58,7 +62,7 @@ On the details screen you can find information about the game statistics, among 
 
 If you're a part of the [**B**oard **G**ame **G**eek](https://www.boardgamegeek.com/) community then you could provide your BGG username and import your existing collection into the app.
 
-There are two ways of doing it. If you don't have any games in your collection yet, then you will see the screen with instructions on how to add the games to your collection - you can either search for them or enter your BGG username and import your existing collection. The other option is to go to *settings* bottom tab and from there you can enter your username and hit *sync*.
+There are two ways of doing it. If you don't have any games in your collection yet, then you will see the screen with instructions on how to add the games to your collection - you can either search for them or enter your BGG username and import your existing collection. The other option is to go to *settings* bottom tab and from there you can enter your username and hit *import*.
 
  Both of the above work in the same way. The app reaches out to BGG XML API and retrieves your collections. The BGG collections are mapped into the BGC app collection in the following way:
 
@@ -71,7 +75,23 @@ There are two ways of doing it. If you don't have any games in your collection y
   [[/images/sync_settings.png|width=300px]]
 </p>
 
-> **NOTE:** The app does not provide the ability to sync game collections back to BGG For example, if you add new games to your collection using BGC App and hit sync, these will not show up in your Board Game Geek profile.
+> **NOTE:** The app does not provide the ability to sync game collections back to BGG.
+
+## Import Plays
+
+If you have logged games in your BGG profile you can now import them over to BGC. Importing of plays can be done by tapping on the import action button on the game statistics page (top right corner). Once the import is done, the plays should show up in the history tab and the statistics for that game should automatically update. 
+
+Importing plays from BGG will also automatically create new players, if they don't yet exists. Existance of a particular player will be determined by their name - must be an exact match.
+
+There could be situations when a play failed to import or cannot be imported. The failures will be listed under the *Import errors* section in the import report dialog with a short explanation of the problem encountered. The report will be generated after the import has been completed. You will have the ability to email us the report with errors - we will look into and assess these to see if there are any unexpected problems.
+
+<p>
+  [[/images/import_plays_button.png|width=300px]]
+  [[/images/import_loading_indicator.png|width=300px]]
+  [[/images/import_report.png|width=300px]]
+</p>
+
+> **NOTE:** There's no global way of importing all of the logged games from BGG.
 
 ## Search Board Games
 
@@ -93,9 +113,22 @@ Keep track of your game scores and different type of statistics by logging games
   [[/images/logging_a_game.png|width=300px]]
 </p>
 
+## Players
+
+To start loging scores of your plays you need to create players. Add all of your family members and/or friends that you enjoy a game with.
+
+You will need to provide player's **name**. Optionally you can take a photo of a player or pick an image/photo from your phone's gallery.
+
+<p>
+  [[/images/no_players.png|width=300px]]
+  [[/images/create_player.png|width=300px]]
+  [[/images/update_player.png|width=300px]]
+  [[/images/players.png|width=300px]]
+</p>
+
 ## Entering Points
 
-BGC provides an intuitive and easy to use expeprience of entering points.
+BGC provides an intuitive and easy to use experience of entering points.
 
 <p>
   [[/images/entering_score.png|width=300px]]
