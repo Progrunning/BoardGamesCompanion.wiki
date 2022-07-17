@@ -153,3 +153,14 @@ Gameplays summary screen provides simple insights to the games you played in a f
 <p>
   [[/images/plays_summary_stats.png|width=300px]]
 </p>
+
+## Settings
+
+In game settings you can change the winning condition of your game. Currently the app supports only two winning conditions, namely:
+
+- Highest score 
+- Lowest score
+
+<p>
+  [[/images/game_settings.png|width=300px]]
+</p>
