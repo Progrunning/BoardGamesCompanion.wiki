@@ -14,6 +14,7 @@ This page is divided in sections that describe all of the features of the Board 
   - [Players](#players)
   - [Entering Points](#entering-points)
   - [Statistics](#statistics)
+  - [Settings](#settings)
 # Collections
 
 Board Games Companion app allows you to keep track of three different type of collections - your **own**, your **friends'** and games that are on your **wishlist**.
