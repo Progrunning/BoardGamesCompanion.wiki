@@ -3,10 +3,10 @@ This page is divided in sections that describe all of the features of the Board 
 # Contents
 - [Collections](#collections)
   - [Filter](#filter-and-sort)
-  - [Search](#search)
+  - [Search](#search-collections)
 - [BGG Integration](#bgg-integration)
   - [Game Details](#details)  
-  - [Search](#search)
+  - [Search](#search-board-games)
   - [Import Collections](#import-collections)
   - [Import Plays](#import-plays)
   - [Top 50 Hot Board Games](#top-50-hot-board-games)
@@ -33,11 +33,15 @@ You can **filter** and **sort** your collections by different categories. This f
   [[/images/collections_filtering.png|width=300px]]
 </p>
 
-## Search 
+## Search: Collections
 
-Type the title of a board game that you're looking for, in the top search bar, to find it in your collection.
+On the search collections page you can find board games in any of your [collections](#collections). Simply start typing a board game name that you're interested in and the suggestions will automatically start showing up.
 
-[[/images/collections_search.png|width=300px]]
+[[/images/collection_search_suggestions.png|width=300px]]
+
+After submitting your query or picking one of the suggestions the results, with board game details, will show on the screen.
+
+[[/images/collection_search_results.png|width=300px]]
 
 # BGG Integration
 
