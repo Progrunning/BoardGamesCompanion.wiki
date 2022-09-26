@@ -189,12 +189,13 @@ The below are screenshots of the screens mentioned in the above steps.
 <p>
   [[/images/backup_settings_hamburger_menu.png|width=300px]]
   [[/images/backup_settings_page.png|width=300px]]
-  [[/images/backup_settings_page_share.png.png|width=300px]]
+  [[/images/backup_settings_page_share.png|width=300px]]
   [[/images/backup_settings_page_delete_backup.png|width=300px]]
 </p>
 
-> IMPORTANT: DO NOT delete the BGC app from your old device before successfully restoring it on your new device.
-> IMPORTANT: The backed up data stays securily on your device and is not used by us in any way.
+> IMPORTANT: 
+> - DO NOT delete the BGC app from your old device before successfully restoring it on your new device.
+> - The backed up data stays securily on your device and is not used by us in any way.
 
 ### Restore - steps on your new device
 
