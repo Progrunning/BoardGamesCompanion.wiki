@@ -15,6 +15,7 @@ This page is divided in sections that describe all of the features of the Board 
   - [Entering Points](#entering-points)
   - [Statistics](#statistics)
   - [Settings](#settings)
+- [Backup](#backup)
 # Collections
 
 Board Games Companion app allows you to keep track of three different type of collections - your **own**, your **friends'** and games that are on your **wishlist**.
@@ -169,3 +170,44 @@ In game settings you can change the winning condition of your game. Currently th
 <p>
   [[/images/game_settings.png|width=300px]]
 </p>
+
+# Backup
+
+If you don't want to lose your game collections, game plays, scores and your players then before switching to a new device please make sure to create a backup of your data. Follow the below steps to successfully backup and restore BGC app data:
+
+### Backup - steps on your current device
+
+1. Go to the Settings page using hamburger menu in the top-left corner of the screen
+2. Tap on the backup button to create a backup
+ - You can create as many backups as you like
+3. A new list entry, with the current time stamp, in the backup and restore section should appear
+4. Tap on the share icon of the item
+5. Pick a way of sharing/saving the backup file that will allow you to restore it on your new device - think of this as a storage place for your data that you will be able to access from the new device. This would usually be some sort of a cloud drive (e.g. Google Drive or iCloud)
+
+The below are screenshots of the screens mentioned in the above steps.
+
+<p>
+  [[/images/backup_settings_hamburger_menu.png|width=300px]]
+  [[/images/backup_settings_page.png|width=300px]]
+  [[/images/backup_settings_page_share.png.png|width=300px]]
+  [[/images/backup_settings_page_delete_backup.png|width=300px]]
+</p>
+
+> IMPORTANT: DO NOT delete the BGC app from your old device before successfully restoring it on your new device.
+> IMPORTANT: The backed up data stays securily on your device and is not used by us in any way.
+
+### Restore - steps on your new device
+
+1. Go to the Settings page using hamburger menu in the top-left corner of the screen
+2. Tap on the restore button
+ - After performing this step your device might ask you to allow access to your files. Please allow it.
+3. Pick the previously backed up data file, that you saved/shared when backing up the data
+ - This is when the cloud drive (e.g. Google Drive) comes in handy because it can be accessed from any device
+
+The below are screenshots of the screens mentioned in the above steps.
+
+<p>
+  [[/images/backup_settings_page_restore.png|width=300px]]  
+</p>
+
+> NOTE: The backup file is platform independed, meaning that there's no problem of using the backup on Android or on iOS, even if it was generated on a different platform.
