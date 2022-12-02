@@ -15,6 +15,7 @@ This page is divided in sections that describe all of the features of the Board 
   - [Entering Points](#entering-points)
   - [Statistics](#statistics)
   - [Settings](#settings)
+- [Play History](#play-history)
 - [Backup](#backup)
 # Collections
 
@@ -170,6 +171,15 @@ In game settings you can change the winning condition of your game. Currently th
 <p>
   [[/images/game_settings.png|width=300px]]
 </p>
+
+# Play History
+
+The play history bottom tab let's you view the history of your logged games. The list of tiles with game summary are ordered by the date.
+
+<p>
+  [[/images/play_history.png|width=300px]]
+</p>
+
 
 # Backup
 
