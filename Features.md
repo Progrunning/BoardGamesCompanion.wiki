@@ -1,15 +1,17 @@
 # Overview
 This page is divided in sections that describe all of the features of the Board Games Companion application.
 # Contents
+- [Overview](#overview)
+- [Contents](#contents)
 - [Collections](#collections)
-  - [Filter](#filter-and-sort)
-  - [Search](#search-collections)
+  - [Filter and Sort](#filter-and-sort)
+  - [Search: Collections](#search-collections)
 - [BGG Integration](#bgg-integration)
-  - [Game Details](#details)  
-  - [Search](#search-board-games)
+  - [Details](#details)
   - [Import Collections](#import-collections)
   - [Import Plays](#import-plays)
-  - [Top 50 Hot Board Games](#top-50-hot-board-games)
+  - [Search Board Games](#search-board-games)
+  - [TOP 50 Hot Board Games](#top-50-hot-board-games)
 - [Log Games](#log-games)
   - [Players](#players)
   - [Entering Points](#entering-points)
@@ -17,6 +19,8 @@ This page is divided in sections that describe all of the features of the Board 
   - [Settings](#settings)
 - [Play History](#play-history)
 - [Backup](#backup)
+    - [Backup - steps on your current device](#backup---steps-on-your-current-device)
+    - [Restore - steps on your new device](#restore---steps-on-your-new-device)
 # Collections
 
 Board Games Companion app allows you to keep track of three different type of collections - your **own**, your **friends'** and games that are on your **wishlist**.
@@ -53,6 +57,8 @@ The app integrates with the [Board Game Geek](https://boardgamegeek.com/) via it
 - [Search](#search-board-games) for any title
 - [Import BGG collections](#import-collections) 
 - Show the currently [TOP 50 hot board games](#top-50-hot-board-games).
+
+> NOTE: **Syncing collections and plays back to BGG is not possible**. There is no officialy exposed APIs to authenticate users, which is required for syncing. Every other app that does allow users to sign in with BGG is essentially "hacking" (for the lack of a better word) their way through the existing system. This process is not officially supported and can break at any moment. Additionally, it's doesn't adhere to the best practices and recommendations in terms of security (i.e. handling the sign in process and user's credentials). The fragility of the process mentioned above and the fact that the sign in process wouldn't be transparent and considered secure - you would need to trust the app you provide credentials to, that it won't do anything malicious with them - we have decided not to follow that path. Rest assured, that if/when BGG decides to create an official and secure way of signing users in we will definitely jump on that bandwagon.
 
 ## Details
 
